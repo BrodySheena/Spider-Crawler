@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRAWLER/01</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar">
+  <button id="open">Open document</button>
+  <button id="sample">Sample</button>
+  <input id="link" type="text" placeholder="Paste a link to a document…" spellcheck="false" autocomplete="off">
+  <button id="go">Go</button>
+  <label class="chk" title="Many sites block browsers from reading them directly. Tick this to fetch through the r.jina.ai reader instead (the link is sent to that service)."><input type="checkbox" id="proxy"> proxy</label>
+  <label class="pick" title="Spider colour"><input type="color" id="color" value="#eef545"></label>
+  <label class="spd" title="How fast the spider crawls down the page"><span>Crawl</span><input type="range" id="speed" min="0.2" max="4" step="0.05" value="2"><b id="speedv">2.0x</b></label>
+  <label class="spd" title="How fast the spider moves its legs"><span>Legs</span><input type="range" id="legspeed" min="0.3" max="3" step="0.05" value="1"><b id="legspeedv">1.0x</b></label>
+  <button id="theme" title="Switch between a paper page and the dark look">Paper</button>
+  <span id="fname"></span>
+</div>
+<input type="file" id="file" hidden accept=".txt,.md,.markdown,.pdf,.docx,.html,.htm,.csv,.json,.xml,.rtf,.log,text/*">
+<main id="doc"></main>
+<canvas id="fx"></canvas>
+<div id="tags"></div>
+<div id="card"></div>
+<div id="hud"></div>
+<div id="done">CRAWL COMPLETE</div>
+<div id="drop">DROP A DOCUMENT TO CRAWL IT</div>
+<div id="toast"></div>
+<aside id="summary"></aside>
+<script src="terms.js"></script>
+<script src="crawler.js"></script>
+<script src="loader.js"></script>
+<script src="panels.js"></script>
+</body>
+</html>
